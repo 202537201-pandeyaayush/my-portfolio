@@ -1,111 +1,29 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Portfolio of Pandey Aayush, Web Programming student at Gachon University.">
-<title>Pandey Aayush | Portfolio</title>
-<style>
-:root{
-  --bg:#f4f6fb; --surface:#ffffff; --text:#17213b; --muted:#3a4466;
-  --accent:#315cff; --accent-text:#ffffff; --border:#d9deef; --hero-a:#1e3a8a; --hero-b:#0891b2;
-}
-@media (prefers-color-scheme: dark){
-  :root{ --bg:#0f1424; --surface:#182036; --text:#eef1fb; --muted:#b4bcd8;
-         --accent:#7c97ff; --accent-text:#0f1424; --border:#2c3657; --hero-a:#16286a; --hero-b:#0b6b86; }
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
-a{color:var(--accent)}
-:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-.skip{position:absolute;left:-999px;top:8px;background:var(--accent);color:var(--accent-text);padding:8px 14px;border-radius:8px;z-index:10}
-.skip:focus{left:8px}
-nav{display:flex;flex-wrap:wrap;gap:6px 20px;justify-content:center;padding:14px 16px;background:var(--surface);border-bottom:1px solid var(--border)}
-nav a{color:var(--text);text-decoration:none;font-weight:700;padding:6px 4px}
-nav a:hover{color:var(--accent);text-decoration:underline}
-header{background:linear-gradient(120deg,var(--hero-a),var(--hero-b));color:#fff;text-align:center;padding:64px 20px}
-header .eyebrow{letter-spacing:.14em;font-size:.8rem;font-weight:700;opacity:.9}
-header h1{font-size:clamp(2rem,6vw,3.2rem);margin:10px 0}
-header p{max-width:620px;margin:0 auto;font-size:1.1rem}
-.btns{margin-top:26px;display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
-.btn{display:inline-block;padding:12px 22px;border-radius:10px;font-weight:700;text-decoration:none;background:#fff;color:#17213b}
-.btn.alt{background:transparent;color:#fff;border:2px solid #fff}
-main{max-width:980px;margin:0 auto;padding:32px 18px}
-section{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:26px;margin-bottom:24px}
-h2{margin-bottom:14px;font-size:1.5rem}
-.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:16px}
-.fact{border:1px solid var(--border);border-radius:10px;padding:14px}
-.fact span{display:block;color:var(--muted);font-size:.85rem}
-.fact b{font-size:1.05rem}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
-.card{border:1px solid var(--border);border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:8px}
-.card .tag{font-size:.78rem;font-weight:700;letter-spacing:.1em;color:var(--muted)}
-.card p{color:var(--muted);flex:1}
-.card a{font-weight:700}
-footer{text-align:center;padding:26px 16px 40px;color:var(--muted)}
-</style>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Aayush Pandey — Computer Science student at Gachon University.">
+<meta name="theme-color" content="#101b2e">
+<title>Aayush Pandey | Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./styles.css">
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<nav aria-label="Main">
-  <a href="#about">About</a>
-  <a href="#work">Work</a>
-  <a href="#contact">Contact</a>
-</nav>
-
-<header>
-  <div class="eyebrow">PORTFOLIO</div>
-  <h1>Pandey Aayush</h1>
-  <p>Web Programming student at Gachon University. This site collects my coursework and projects.</p>
-  <div class="btns">
-    <a class="btn" href="#work">View my work</a>
-    <a class="btn alt" href="https://202537201-pandeyaayush.github.io/course-archive/">Course archive</a>
-  </div>
-</header>
-
-<main id="main">
-  <section id="about">
-    <h2>About me</h2>
-    <p>I’m studying web programming at Gachon University. In this course I’ve worked on HTML, CSS, JavaScript, accessibility, performance and React. Add a sentence or two here about your own interests and goals.</p>
-    <div class="facts">
-      <div class="fact"><span>Name</span><b>Pandey Aayush</b></div>
-      <div class="fact"><span>Student ID</span><b>202537201</b></div>
-      <div class="fact"><span>University</span><b>Gachon University</b></div>
-      <div class="fact"><span>Course</span><b>Web Programming (K0126_002)</b></div>
-    </div>
-  </section>
-
-  <section id="work">
-    <h2>My work</h2>
-    <div class="cards">
-      <article class="card">
-        <span class="tag">WEEK 09 · TASK 01</span>
-        <h3>Accessibility Audit Report</h3>
-        <p>An accessibility audit of the Student Budget Tracker, with findings, fixes and a Lighthouse retest.</p>
-        <a href="task1.html">Open task 1 →</a>
-      </article>
-      <article class="card">
-        <span class="tag">ARCHIVE</span>
-        <h3>Web Programming course archive</h3>
-        <p>All of my weekly tasks in one place, from the early weeks through accessibility and performance.</p>
-        <a href="https://202537201-pandeyaayush.github.io/course-archive/">Open the archive →</a>
-      </article>
-      <article class="card">
-        <span class="tag">SOURCE CODE</span>
-        <h3>GitHub repository</h3>
-        <p>The code behind this portfolio and my other course projects.</p>
-        <a href="https://github.com/202537201-pandeyaayush">View my GitHub →</a>
-      </article>
-    </div>
-  </section>
-
-  <section id="contact">
-    <h2>Contact</h2>
-    <p>Find my code on <a href="https://github.com/202537201-pandeyaayush">GitHub</a>. You can add your email address here as well.</p>
-  </section>
-</main>
-
-<footer>Created by Pandey Aayush · Student ID: 202537201</footer>
-</body>
-</html>
+<header class="topbar"><a class="brand" href="#home">Aayush<span>.</span></a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+<nav class="nav"><a href="#home">Home</a><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav></header>
+<main>
+<section class="hero section-wrap" id="home"><div class="hero-copy"><p class="eyebrow"><i></i> COMPUTER SCIENCE STUDENT · GACHON UNIVERSITY</p><p class="hello">Hello, I'm</p><h1>Aayush <span>Pandey</span></h1><h2>Building my skills, <span>one project at a time.</span></h2><p class="intro">I'm a Computer Science student interested in web development, creative problem-solving, and building useful digital experiences.</p>
+<div class="hero-actions"><a class="btn primary" href="#projects">Explore my work ↗</a><a class="btn secondary" href="#" id="download-cv">Download CV ↓</a></div>
+<div class="social-line"><a href="https://github.com/202537201-pandeyaayush" target="_blank" rel="noreferrer">GitHub ↗</a><b></b><a href="https://202537201-pandeyaayush.github.io/course-archive/" target="_blank" rel="noreferrer">Course archive ↗</a></div></div>
+<div class="hero-visual"><div class="photo-glow"></div><div class="photo-frame"><img src="./assets/aayush-pandey.jpg" alt="Aayush Pandey"></div><div class="floating-tag tag-top">✦ Curious mind</div><div class="floating-tag tag-bottom"><strong>202537201</strong><small>Gachon University</small></div></div><a class="scroll-cue" href="#about">SCROLL TO EXPLORE ↓</a></section>
+<section class="content-section" id="about"><div class="section-wrap"><p class="eyebrow">01 / ABOUT</p><h2 class="section-title">A little about <span>me.</span></h2><div class="about-grid"><p class="about-lead">I’m studying Computer Science at Gachon University and turning what I learn into practical projects.</p><div class="about-text"><p>My coursework has helped me explore HTML, CSS, JavaScript, React, accessibility, and web performance. I enjoy learning by building, improving my work, and trying new approaches.</p><div class="facts"><div><small>Student ID</small><strong>202537201</strong></div><div><small>University</small><strong>Gachon University</strong></div><div><small>Department</small><strong>Computer Science</strong></div><div><small>Year</small><strong>2nd Year · GPA 3.61</strong></div></div></div></div></div></section>
+<section class="content-section alt" id="education"><div class="section-wrap"><p class="eyebrow">02 / EDUCATION</p><h2 class="section-title">Learning with <span>purpose.</span></h2><article class="timeline-card"><div class="timeline-dot"></div><div><p class="card-kicker">2025 — PRESENT</p><h3>Gachon University</h3><p>B.S. in Computer Science · Second-year student</p><p class="muted">GPA: 3.61</p></div><span class="status">IN PROGRESS</span></article></div></section>
+<section class="content-section" id="skills"><div class="section-wrap"><p class="eyebrow">03 / SKILLS</p><h2 class="section-title">Tools I work <span>with.</span></h2><div class="skill-grid"><article class="skill-card"><em>⌘</em><h3>Web Development</h3><p>HTML5 · CSS3 · JavaScript</p></article><article class="skill-card"><em>⚛</em><h3>Frontend</h3><p>React · Responsive UI</p></article><article class="skill-card"><em>◇</em><h3>Web Fundamentals</h3><p>Accessibility · Form validation · Performance</p></article><article class="skill-card"><em>⌁</em><h3>Tools & Workflow</h3><p>Git · GitHub · Vite</p></article></div></div></section>
+<section class="content-section alt" id="projects"><div class="section-wrap"><p class="eyebrow">04 / SELECTED WORK</p><h2 class="section-title">Things I’ve <span>built.</span></h2><div class="project-grid">
+<article class="project-card"><label>01</label><p class="card-kicker">WEB DEVELOPMENT · COURSEWORK</p><h3>Web Programming Course Archive</h3><p>A collection of weekly web development assignments and projects, organized in a responsive archive.</p><div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span></div><a href="https://202537201-pandeyaayush.github.io/course-archive/" target="_blank" rel="noreferrer">View project ↗</a></article>
+<article class="project-card"><label>02</label><p class="card-kicker">TEAM PROJECT</p><h3>Student Budget Tracker</h3><p>A student-focused web project for tracking income, expenses, and budget balance.</p><div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a href="https://sushant0101n-gif.github.io/team-4-project/proposal/" target="_blank" rel="noreferrer">View project ↗</a></article>
+<article class="project-card"><label>03</label><p class="card-kicker">PERSONAL WEBSITE</p><h3>Personal Portfolio</h3><p>A personal website to introduce myself, share selected work, and document my learning journey.</p><div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a href="https://github.com/202537201-pandeyaayush/my-portfolio" target="_blank" rel="noreferrer">GitHub repository ↗</a></article>
+</div></div></section>
+<section class="content-section contact-section" id="contact"><div class="section-wrap contact-inner"><div><p class="eyebrow">05 / CONTACT</p><h2 class="section-title">Let’s connect<span>.</span></h2><p class="contact-copy">I’m always interested in learning, collaborating, and connecting with people who enjoy building things.</p></div><div class="contact-links"><a href="https://github.com/202537201-pandeyaayush" target="_blank" rel="noreferrer"><span>GitHub</span><b>↗</b></a><a href="https://202537201-pandeyaayush.github.io/course-archive/" target="_blank" rel="noreferrer"><span>Course Archive</span><b>↗</b></a><a href="#" id="download-cv-footer"><span>Download my CV</span><b>↓</b></a></div></div></section>
+</main><footer><a class="brand" href="#home">Aayush<span>.</span></a><p>Designed & built by Aayush Pandey · © <span id="year"></span></p><a href="#home">Back to top ↑</a></footer><script src="./script.js"></script></body></html>
